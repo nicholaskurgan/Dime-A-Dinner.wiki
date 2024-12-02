@@ -1,8 +1,9 @@
 # Purpose
-* Detail the configuration and usage of various services integrated into the app.
+* Spoonacular API is integrated for recipe searches
 
 # Authentication
-* Configuration and usage of Authentication, including the authentication method(s) used (e.g. email/password, Google, Facebook, etc) any custom rules or integrations
+* Authentication is handled with an email and a password set by the user upon account creation
+* external authentication is not used such as google, facebook, etc
 
 # Cloud Functions
 * Overview of Cloud Functions used, their triggers, code, code documentation, and deployment
