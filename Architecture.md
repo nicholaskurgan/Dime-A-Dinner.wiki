@@ -17,3 +17,6 @@
 
 # Backend Architecture
 * Overview of the backend structure, including the server, database, and third-party services
+* The backend consists of a google firebase firestore system to hold user information and collect analytics
+* there is also calls to the spoonacular API for recipe searches
+* backend server is called when the user adds or removes saved things on the app, as the backend stores what the user has 
