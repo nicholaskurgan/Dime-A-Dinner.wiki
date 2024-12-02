@@ -4,7 +4,7 @@
 # Architecture Diagram
 * Visual representation of the system architecture, showing the interaction between different components.
 
-#Frontend Architecture
+# Frontend Architecture
 * Overview of the frontend structure, major components, and libraries used.
 
 # Backend Architecture
