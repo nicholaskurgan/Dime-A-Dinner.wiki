@@ -3,6 +3,8 @@
 
 # Database Diagram
 * Visual representation of the collections and documents.
+![image](https://github.com/user-attachments/assets/84c2c155-f11f-4577-a2aa-55fc2ed353ab)
+
 
 # Collections and Documents
 * Description of each collection and the structure of its documents.
