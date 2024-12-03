@@ -1,6 +1,6 @@
 # Purpose
 * Spoonacular API is integrated for recipe searches
-* 
+* dietary restrictions can be added to searches from users to limit results
 
 # Authentication
 * Authentication is handled with an email and a password set by the user upon account creation
