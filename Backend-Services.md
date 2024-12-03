@@ -6,13 +6,20 @@
 * external authentication is not used such as google, facebook, etc
 
 # Cloud Functions
-* Overview of Cloud Functions used, their triggers, code, code documentation, and deployment
+* due to api limitations, there are no cloud functions used currently
+* api key dependent functions would need to be moved to the cloud before a full public release
 
 # Database Security
 * Describe database security rules and how/where they are set.
+* database rules are set from flutterflow, and are currently more open for development purposes
+* rules will need to be changed for a full release
 
 # Metrics/Analytics
-* Describe how all metrics are collected referring to specific services on the backend (e.g. Firebase Analytics).
+* firebase collects and aggregates our analytics
+* these are specific actions or data outputs from the app
+* logins, signups, items made, account creation date, etc
+* data is fed into google analytics to be organized and displayed in the firebase backend
 
 # Remote Configuration
 * If Remote Configuration is used with your app, then describe the configurations controlled by it and the typical instances in which a component would be updated.
+* currently no remote config
