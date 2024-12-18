@@ -5,7 +5,7 @@
 * the app populates its lists using the data stored in the firestore backend.
 
 # Architecture Diagram
-* Visual representation of the system architecture, showing the interaction between different components.
+![image](https://github.com/user-attachments/assets/835d6607-c70c-45eb-acd6-7788a0a3911c)
 
 # Frontend Architecture
 * The front end is broken up into multiple pages the user navigates with a bottom nav bar
