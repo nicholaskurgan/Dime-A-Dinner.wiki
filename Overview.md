@@ -12,8 +12,9 @@
 
 # Main features
 * Find and save recipies
-* add pantry items and create a shopping list
-* find ingredients to add to the shopping list
+* view recipe details like instructions and ingredients
+* add items to a shopping list
+* add or move items to the pantry list
 
 
 # Technologies used (e.g., Dart/Flutter, FlutterFlow, Firestore, Firebase)
