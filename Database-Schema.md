@@ -1,5 +1,9 @@
 # Purpose
 * Detail the structure of the Firestore database used in the app.
+* The firebase and firestore system hold and organize user data
+* data like accounts, items, recipies, etc
+* firestore links users items to their user id and account information
+
 
 
 # Database Diagram
