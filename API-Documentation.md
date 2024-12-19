@@ -2,20 +2,18 @@
 * Document the Web APIs and your own cloud functions used by the app, including endpoints, request methods, and data formats.
 
 # API Endpoints
-* List of API endpoints with descriptions of their purpose.
 
-*In total we have 3 API calls between 2 different APIs
+* In total we have 3 API calls between 2 different APIs
 
 ## Spoonacular: complex search endoint (used twice, https://api.spoonacular.com/recipes/complexSearch)
 * The complex search allows you to feed the API parameters to return a list of recipes which
 * match the conditions along with detailed information about them. The first call was used
 * to list out recipes in the search tab white the second was to retrieve recipes the user saved
 
-## Pixabay: api endpoint (used twice, https://pixabay.com/api/)
+## Pixabay: api endpoint (https://pixabay.com/api/)
 * Pixabay's API provides images which we used for getting indrediant pictures
 
 # Request and Response Formats
-* Details of the expected request and response formats, including headers, parameters, and body content. If JSON is used, then provide the JSON schema.
 
 ## Spoonacular:
 * The first API call uses 5 parameters for the get request. The two major query parameter are "includeIngredients" (string) and "diet" (string).
@@ -36,9 +34,14 @@
 
 ##Pixabay
 
+* Our use of Pixabay involves 2 paramaters. The first is "key" (API key) and the second is "q" (query). The API is being used to retrieve images of
+* ingredients in saved recipes for when you tap on them to show more info by feeding the ingredient name into the query parameter.
+
+* Pixaby returns a large amount of information on the image pages in list (JSON format) but we are interested in the image URL to display in our app.
+
 # Authentication
-* Description of any authentication mechanisms used (e.g. API keys and how they are managed).
 
 * Our API authentications were through the use of API keys obtained from spoonacular and Pixabay. Due to the frequency of 
-* having to switch out our spoonacular key (limited calls with free version) we used an app state variable we could easily change.
+* having to switch out our spoonacular key (limited calls with free version) we used an app state variable we could easily change
+* attached to both versions of the API call.
 
