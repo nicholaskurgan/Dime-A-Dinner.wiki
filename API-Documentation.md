@@ -20,7 +20,7 @@
 
 * The API returns a JSON file containing the amount of recipes set through "number" (or just one for the second call as it is a specific title) and a lot of information on each recipe due to use of "addRecipeInformation." the information where are interest includes namely the title and image path for listed recipes but also information on the ingredients/instructions for saved recipes in the second call. Each piece of information is labeled and on its own line.
 
-##Pixabay
+## Pixabay
 
 * Our use of Pixabay involves 2 paramaters. The first is "key" (API key) and the second is "q" (query). The API is being used to retrieve images of ingredients in saved recipes for when you tap on them to show more info by feeding the ingredient name into the query parameter.
 
